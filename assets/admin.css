@@ -1,0 +1,218 @@
+.mfx-status-bar {
+    margin: 15px 0;
+    padding: 10px 15px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-left-width: 4px;
+}
+
+.mfx-status-label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.mfx-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.mfx-status-active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.mfx-status-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.mfx-status-inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.mfx-tab-content {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-top: none;
+    padding: 20px;
+}
+
+.mfx-provider-settings {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 0 15px;
+    margin: 10px 0 20px;
+    background: #fafafa;
+}
+
+.mfx-provider-settings .form-table th {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.mfx-webhook-url {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #f0f0f1;
+    border-radius: 3px;
+    word-break: break-all;
+}
+
+.mfx-logs-section h2 {
+    margin-top: 0;
+}
+
+.mfx-logs-toolbar {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.mfx-logs-toolbar select {
+    min-width: 200px;
+}
+
+.mfx-log-entries {
+    max-height: 500px;
+    overflow-y: auto;
+    border: 1px solid #ccd0d4;
+}
+
+.mfx-log-entries table {
+    margin: 0;
+    border: none;
+}
+
+.mfx-log-line {
+    display: block;
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-all;
+    background: transparent;
+}
+
+.mfx-log-error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.mfx-log-warning {
+    background: #fff8e1;
+    color: #f57f17;
+}
+
+.mfx-log-info {
+    color: #1565c0;
+}
+
+.mfx-log-debug {
+    color: #757575;
+}
+
+.mfx-no-logs {
+    color: #666;
+    font-style: italic;
+}
+
+/* Help Section */
+.mfx-help-section {
+    max-width: 800px;
+}
+
+.mfx-help-provider-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.mfx-help-card {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.mfx-help-card h3 {
+    margin-top: 0;
+    color: #23282d;
+}
+
+.mfx-help-card ol,
+.mfx-help-card ul {
+    margin-bottom: 0;
+}
+
+.mfx-help-card code {
+    background: #e8e8e8;
+    padding: 5px 10px;
+    display: inline-block;
+    margin: 5px 0;
+}
+
+.mfx-notice-list {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.mfx-notice-list li {
+    margin-bottom: 5px;
+}
+
+.mfx-notice-time {
+    color: #666;
+    font-size: 12px;
+}
+
+.mfx-copy-btn {
+    margin-left: 10px !important;
+}
+
+.mfx-copy-btn.copied {
+    background: #46b450 !important;
+    border-color: #46b450 !important;
+    color: #fff !important;
+}
+
+#mfx_reply_secret_key {
+    font-family: monospace;
+}
+
+.mfx-test-success {
+    color: #46b450;
+}
+
+.mfx-test-error {
+    color: #dc3232;
+}
+
+.mfx-reply-settings .form-table th {
+    width: 220px;
+}
+
+@media screen and (max-width: 782px) {
+    .mfx-logs-toolbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mfx-logs-toolbar select {
+        width: 100%;
+    }
+
+    .mfx-reply-settings .form-table th {
+        width: auto;
+    }
+
+    .mfx-help-provider-tabs {
+        flex-wrap: wrap;
+    }
+}
